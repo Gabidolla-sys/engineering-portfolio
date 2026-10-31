@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11161b">
+  <meta name="description" content="Инженерное портфолио Габидоллы Курмангазы: КИПиА, АТХ, АПС, АСУ ТП и опыт механизированной добычи.">
+  <title>Габидолла Курмангазы — инженер КИПиА / АТХ</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="header">
+    <a class="identity" href="#top" aria-label="Габидолла Курмангазы — на главную"><span class="identity-mark">GK</span><span class="identity-label">ИНЖЕНЕРНОЕ<br>ПОРТФОЛИО</span></a>
+    <button class="menu-button" aria-expanded="false" aria-controls="navigation">Разделы <span>☰</span></button>
+    <nav id="navigation" class="navigation" aria-label="Навигация по сайту">
+      <a href="#profile">Профиль</a><a href="#experience">Опыт</a><a href="#projects">Проекты</a><a href="#skills">Компетенции</a><a href="#credentials">Документы</a>
+      <a class="nav-cta" href="#contact">Контакт <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> АКТАУ · КАЗАХСТАН <span class="eyebrow-divider">/</span> КИПиА · АТХ · АВТОМАТИЗАЦИЯ</p>
+        <h1>Проектирую<br>системы.<br><span>Понимаю поле.</span></h1>
+        <p class="hero-description">Габидолла Курмангазы — инженер по автоматизации и КИПиА. Сочетаю проектную документацию и подбор приборов с практическим опытом на нефтегазовых объектах.</p>
+        <div class="hero-actions"><a class="button button-primary" href="documents/Резюме_Габидолла.pdf" download>Скачать резюме <span>↓</span></a><a class="button button-quiet" href="#projects">Инженерные кейсы <span>↘</span></a></div>
+        <div class="hero-foot"><span>АТХ / КИПиА</span><span class="hero-foot-line"></span><span>AutoCAD · PLC · SCADA · Field</span></div>
+      </div>
+      <div class="hero-graphic" aria-label="Схематичная иллюстрация инженерной системы">
+        <div class="graphic-meta meta-left">SYSTEM / 01<br>FIELD INSTRUMENTATION</div><div class="graphic-meta meta-right">SIGNAL PATH<br>01—04</div>
+        <svg class="instrument-schematic" viewBox="0 0 600 540" role="img" aria-labelledby="schematic-title">
+          <title id="schematic-title">Схема: полевой прибор, PLC и SCADA</title>
+          <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#33404a" stroke-width=".55"/></pattern><linearGradient id="amber" x1="0" x2="1"><stop stop-color="#f7b24c"/><stop offset="1" stop-color="#ffda88"/></linearGradient></defs>
+          <rect x="38" y="38" width="524" height="464" fill="url(#grid)" opacity=".62"/>
+          <path d="M94 266H217M314 266H389M480 266V158M480 266V370" fill="none" stroke="#e7aa4e" stroke-width="2" stroke-dasharray="7 6"/>
+          <path d="M94 266V139H159M94 266V399H162" fill="none" stroke="#7195a5" stroke-width="1.4"/>
+          <circle cx="94" cy="266" r="26" fill="#18222a" stroke="url(#amber)" stroke-width="2"/><circle cx="94" cy="266" r="7" fill="#f7b24c"/><path d="M94 237V220M94 312V295M65 266H47M141 266H123" stroke="#f7b24c" stroke-width="1.4"/>
+          <rect x="217" y="206" width="97" height="120" rx="4" fill="#18222a" stroke="#e7aa4e" stroke-width="2"/><path d="M235 225H296M235 240H296M235 255H278M235 290H265" stroke="#788b91" stroke-width="2"/><circle cx="289" cy="290" r="5" fill="#e7aa4e"/><text x="265" y="351" text-anchor="middle" class="diagram-label">PLC</text>
+          <rect x="389" y="217" width="91" height="98" rx="4" fill="#18222a" stroke="#7195a5" stroke-width="2"/><rect x="401" y="230" width="67" height="46" fill="#202e35" stroke="#7195a5"/><path d="M408 265l12-12 11 7 13-18 12 8" fill="none" stroke="#f7b24c" stroke-width="2"/><circle cx="410" cy="294" r="3" fill="#7fa99a"/><circle cx="424" cy="294" r="3" fill="#f7b24c"/><text x="434" y="340" text-anchor="middle" class="diagram-label">SCADA</text>
+          <circle cx="159" cy="139" r="16" fill="#18222a" stroke="#7195a5" stroke-width="1.5"/><text x="159" y="143" text-anchor="middle" class="tiny-label">PT</text><text x="181" y="143" class="small-label">FIELD DEVICE</text>
+          <rect x="162" y="385" width="48" height="28" rx="2" fill="#18222a" stroke="#7195a5"/><path d="M170 392h31M170 399h21M170 406h27" stroke="#7195a5"/><text x="221" y="404" class="small-label">JUNCTION BOX</text>
+          <path d="M480 158H510M480 370H510" stroke="#7195a5"/><circle cx="518" cy="158" r="7" fill="#e7aa4e"/><circle cx="518" cy="370" r="7" fill="#e7aa4e"/><text x="536" y="163" class="tiny-label">HMI</text><text x="536" y="375" class="tiny-label">I/O</text>
+          <path d="M74 458H520" stroke="#33404a"/><text x="74" y="480" class="tiny-label">P&amp;ID</text><text x="167" y="480" class="tiny-label">CONTROL LOGIC</text><text x="327" y="480" class="tiny-label">ALARMS · DATA</text>
+          <circle cx="314" cy="266" r="4" fill="#f7b24c"/><circle cx="389" cy="266" r="4" fill="#f7b24c"/>
+        </svg>
+        <div class="graphic-card card-top"><span>DESIGN</span><b>01</b><small>чертёж → решение</small></div>
+        <div class="graphic-card card-bottom"><span>FIELD</span><b>03</b><small>скважины с удалённым мониторингом</small></div>
+        <div class="graphic-caption">FUNCTIONAL OVERVIEW · NOT A PROJECT DRAWING</div>
+      </div>
+      <div class="hero-index"><span>01</span><i></i><span>INSTRUMENTATION &amp; CONTROL</span><span class="index-right">ПОРТФОЛИО · 2026</span></div>
+    </section>
+
+    <section class="quick-facts"><div class="container fact-grid"><div><span>01 / ОБРАЗОВАНИЕ</span><b>KBTU</b><small>Автоматизация и управление · 2021—2025</small></div><div><span>02 / ТЕКУЩАЯ РОЛЬ</span><b>Инженер АТХ</b><small>Проектирование КИПиА и автоматизации</small></div><div><span>03 / ПОЛЕВОЙ ОПЫТ</span><b>ШГН · SCADA · диагностика</b><small>TAM Analyzer · Echometer · мониторинг</small></div><div><span>04 / РАБОЧАЯ СРЕДА</span><b>Нефтегаз</b><small>Проектирование, эксплуатация, надёжность</small></div></div></section>
+
+    <section class="section container" id="profile">
+      <div class="section-label"><span>02 / ПРОФИЛЬ</span><i></i><span>ОБ ИНЖЕНЕРЕ</span></div>
+      <div class="profile-grid"><h2>От сигнала<br>до <em>решения.</em></h2><div class="profile-copy"><p class="lead">Мой профиль — приборы и системы управления в реальной производственной среде: от выбора оборудования и чертежей до диагностики скважинного оборудования и анализа замечаний.</p><p>В проектировании работаю с AutoCAD, схемами и комплектами документации АТХ/КИПиА. В нефтегазовой эксплуатации получил практический опыт с установками штанговых глубинных насосов, приборами мониторинга и работой на объекте. Стремлюсь создавать решения, которые понятны и проектировщику, и специалисту на площадке.</p><div class="profile-note"><span class="note-icon">⌁</span><span>Фокус: надёжность измерений, согласованность документации и понятные сигнальные цепи.</span></div></div></div>
+    </section>
+
+    <section class="section experience-section" id="experience"><div class="container">
+      <div class="section-label"><span>03 / ПУТЬ</span><i></i><span>ОПЫТ РАБОТЫ</span></div>
+      <div class="section-heading"><h2>Проектный офис<br><em>и производственная площадка.</em></h2><p>Три этапа в нефтегазовой и инженерной среде — от практики по надёжности до проектирования АТХ/КИПиА.</p></div>
+      <div class="timeline">
+        <article class="timeline-row"><div class="timeline-date">АВГ 2026 — СЕЙЧАС<span class="time-line"></span></div><div class="timeline-marker"><i></i></div><div class="timeline-content"><p class="company">CONSTRUCTION NS · АКТАУ</p><h3>Инженер-проектировщик АТХ</h3><p>Разрабатываю и актуализирую чертежи и проектную документацию по приборам и системам управления. Подбираю оборудование по требованиям проекта, готовлю опросные листы и технические запросы, выполняю расчёты электропитания и отрабатываю комментарии заказчика.</p><div class="tags"><span>AUTOCAD</span><span>ПОДБОР ОБОРУДОВАНИЯ</span><span>ТЕХНИЧЕСКАЯ ДОКУМЕНТАЦИЯ</span></div></div></article>
+        <article class="timeline-row"><div class="timeline-date">ОКТ 2025 — ИЮЛ 2026<span class="time-line"></span></div><div class="timeline-marker"><i></i></div><div class="timeline-content"><p class="company">SMART-TECHNO · АКТАУ / БУЗАЧИ</p><h3>Младший инженер по механизированной добыче</h3><p>Участвовал в обслуживании и диагностике оборудования ШГН, мониторинге работы скважин и полевых работах. Работал с TAM Analyzer и Echometer, анализировал динамограммы, наполнение насоса и уровни жидкости. Участвовал в установке контроллеров дистанционного мониторинга на трёх скважинах.</p><div class="tags"><span>ШГН</span><span>TAM ANALYZER</span><span>ECHOMETER</span><span>REMOTE MONITORING</span></div></div></article>
+        <article class="timeline-row"><div class="timeline-date">ИЮЛ — АВГ 2024<span class="time-line"></span></div><div class="timeline-marker"><i></i></div><div class="timeline-content"><p class="company">NCOC · АТЫРАУ</p><h3>Стажёр отдела надёжности оборудования</h3><p>Прошёл производственную практику в North Caspian Operating Company. Знакомился с инженерной информацией по надёжности и техническому обслуживанию оборудования, подготовкой технической документации и рабочими процессами нефтегазового предприятия.</p><div class="tags"><span>RELIABILITY</span><span>ОБОРУДОВАНИЕ</span><span>ПРАКТИКА NCOC</span></div></div></article>
+      </div>
+    </div></section>
+
+    <section class="section container projects-section" id="projects">
+      <div class="section-label"><span>04 / ИНЖЕНЕРНЫЕ КЕЙСЫ</span><i></i><span>РАБОЧИЕ ЗАДАЧИ</span></div>
+      <div class="section-heading"><h2>Опыт, показанный<br><em>через задачи.</em></h2><p>Публичное описание обобщено: рабочие чертежи, спецификации и чувствительные данные площадок не публикуются.</p></div>
+      <div class="case-grid">
+        <article class="case-card case-main"><div class="case-top"><span>CASE 01 / FIRE &amp; INSTRUMENTATION</span><span class="case-type">РАБОЧИЙ ПРОЕКТ</span></div><div class="case-visual aps-visual"><div class="visual-stamp">АПС<br><small>ЕСЗ</small></div><div class="loop loop-one"><i></i><i></i><i></i><i></i><b>ШЛЕЙФ / 01</b></div><div class="loop loop-two"><i></i><i></i><i></i><b>ШЛЕЙФ / 02</b></div><div class="cabinet"><span>ШК</span><b>КОНТРОЛЬ</b><small>АЛАРМ · СВЯЗЬ</small></div><span class="aps-label">Елемес · данные объекта не раскрываются</span></div><div class="case-content"><div><h3>Автоматическая пожарная сигнализация</h3><p class="case-subtitle">Елемес · нефтегазовый объект</p></div><a class="case-open" href="https://kz.linkedin.com/in/gabidolla" target="_blank" rel="noreferrer" aria-label="Открыть LinkedIn">↗</a><p>Участвовал в разработке и актуализации комплекта АПС: планы, структурные и функциональные схемы, подключения оборудования, шкаф и кабельные связи. Проверял согласованность проектных документов и вносил изменения по замечаниям, включая раздельный контроль площадок в шлейфах.</p><div class="case-outcome"><span>ИНЖЕНЕРНЫЙ РЕЗУЛЬТАТ</span><b>Согласованная документация и понятная структура сигналов</b></div><div class="tags"><span>АПС</span><span>АВТОCAD</span><span>СХЕМЫ СОЕДИНЕНИЙ</span><span>РАБОТА С ЗАМЕЧАНИЯМИ</span></div></div></article>
+        <article class="case-card"><div class="case-top"><span>CASE 02 / ARTIFICIAL LIFT</span><span class="case-type">ПОЛЕВОЙ ОПЫТ</span></div><div class="case-visual well-visual"><div class="well-grid"></div><div class="well-head"><span class="well-lamp"></span><div class="well-column"></div><div class="well-base"></div></div><div class="monitor-card"><span>WELL MONITORING</span><b>LOAD · POSITION</b><small>LIVE DATA / FIELD</small><div class="mini-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><span class="well-caption">ШГН / БУЗАЧИ</span></div><div class="case-content"><div><h3>Мониторинг и диагностика ШГН</h3><p class="case-subtitle">Полевые работы · Бузачи</p></div><a class="case-open" href="https://kz.linkedin.com/in/gabidolla" target="_blank" rel="noreferrer" aria-label="Открыть материалы на LinkedIn">↗</a><p>Работал с производственными данными и диагностикой скважин: динамограммы, наполнение насоса и уровни жидкости. Участвовал в подключении контроллеров дистанционного мониторинга на трёх скважинах. Для публикации медиа по проекту — ссылка на мой LinkedIn.</p><div class="case-outcome"><span>ОБОРУДОВАНИЕ И ДАННЫЕ</span><b>TAM Analyzer · Echometer · контроллеры мониторинга</b></div><div class="tags"><span>ШГН</span><span>ДИНАМОГРАММА</span><span>FIELD ENGINEERING</span></div><a class="case-media-link" href="https://kz.linkedin.com/in/gabidolla" target="_blank" rel="noreferrer">Медиа и публикации LinkedIn <span>↗</span></a></div></article>
+      </div>
+      <div class="case-note"><span class="note-symbol">i</span><p>Кейсы описывают мой вклад в командную работу. Данные по конкретным объектам, заказчикам, численным параметрам и исходным чертежам здесь намеренно не раскрываются.</p></div>
+    </section>
+
+    <section class="section skills-section" id="skills"><div class="container">
+      <div class="section-label"><span>05 / КОМПЕТЕНЦИИ</span><i></i><span>ИНСТРУМЕНТЫ И МЕТОДЫ</span></div>
+      <div class="section-heading"><h2>Моя инженерная<br><em>панель инструментов.</em></h2><p>Навыки собраны по резюме. Уровни не дорисовываю: там, где нет оценки, перечисляю подтверждённые технологии и рабочие задачи.</p></div>
+      <div class="competency-list">
+        <article class="competency"><span class="comp-number">01</span><div><h3>КИПиА · АТХ · проектирование</h3><p>AutoCAD · подбор средств измерения и оборудования · P&amp;ID · опросные листы · технические запросы · расчёт электропитания · ревизия документации</p></div><span class="comp-mark">⌖</span></article>
+        <article class="competency"><span class="comp-number">02</span><div><h3>PLC · системы управления</h3><p>Siemens TIA Portal · S7-1200/1500 · Ladder Logic (LD) · Structured Text (ST) · Unity Pro</p></div><span class="comp-mark">⌘</span></article>
+        <article class="competency"><span class="comp-number">03</span><div><h3>SCADA · мониторинг</h3><p>WinCC · Honeywell Experion PKS · TAM (Total Asset Monitor) · Echometer · анализ рабочих параметров</p></div><span class="comp-mark">◉</span></article>
+        <article class="competency"><span class="comp-number">04</span><div><h3>Расчёты · автоматизация задач</h3><p>MATLAB / Simulink · Python · C++ · MS Office · GitHub · Linux</p></div><span class="comp-mark">∿</span></article>
+      </div>
+      <div class="safety-strip"><span class="safety-icon">⌁</span><p><b>Инженерный принцип</b><br>Проверять исходные данные, сохранять связь между схемами и спецификацией, документировать каждое изменение.</p><span class="safety-code">TRACEABLE<br>BY DESIGN</span></div>
+    </div></section>
+
+    <section class="section container credentials-section" id="credentials">
+      <div class="section-label"><span>06 / ДОКУМЕНТЫ</span><i></i><span>ПОДТВЕРЖДЕНИЯ</span></div>
+      <div class="section-heading"><h2>Квалификация<br><em>и подтверждения.</em></h2><p>Оригиналы резюме, сертификатов и письма NCOC вложены в папку сайта и открываются по ссылкам.</p></div>
+      <div class="credential-grid">
+        <article class="credential credential-wide"><a class="certificate-preview" href="documents/Siemens_Operations_Industrial_Engineer_Simulation.pdf" target="_blank" rel="noreferrer"><img src="assets/siemens-simulation-certificate.png" alt="Сертификат Siemens and Forage: Operations Industrial Engineer Job Simulation"></a><div class="credential-info"><span class="credential-kicker">SIEMENS × FORAGE · 31 ОКТЯБРЯ 2026</span><h3>Operations Industrial Engineer Job Simulation</h3><p>Практическая симуляция: time studies и предложения по улучшению компоновки.</p><a class="document-link" href="documents/Siemens_Operations_Industrial_Engineer_Simulation.pdf" target="_blank" rel="noreferrer">Открыть сертификат <span>↗</span></a></div></article>
+        <article class="credential credential-wide"><a class="certificate-preview" href="documents/AWS_Foundations_of_Prompt_Engineering.pdf" target="_blank" rel="noreferrer"><img src="assets/aws-prompt-certificate.png" alt="AWS Training and Certification: Foundations of Prompt Engineering"></a><div class="credential-info"><span class="credential-kicker">AWS TRAINING &amp; CERTIFICATION · 29 ОКТЯБРЯ 2026</span><h3>Foundations of Prompt Engineering</h3><p>Дополнительное обучение на стыке инженерных задач и цифровых инструментов.</p><a class="document-link" href="documents/AWS_Foundations_of_Prompt_Engineering.pdf" target="_blank" rel="noreferrer">Открыть сертификат <span>↗</span></a></div></article>
+        <article class="credential credential-document"><div class="doc-icon">PDF<span>CV</span></div><div class="credential-info"><span class="credential-kicker">РЕЗЮМЕ</span><h3>Automation &amp; Control / Instrumentation Engineer</h3><p>Опыт, образование, технологии и языки.</p><a class="document-link" href="documents/Резюме_Габидолла.pdf" download>Скачать резюме <span>↓</span></a></div></article>
+        <article class="credential credential-document"><div class="doc-icon doc-blue">NCOC<span>2024</span></div><div class="credential-info"><span class="credential-kicker">NORTH CASPIAN OPERATING COMPANY · 2024</span><h3>Письмо о производственной практике</h3><p>Подтверждает практику в компании с 9 июля по 9 августа 2024 года.</p><a class="document-link" href="documents/NCOC_производственная_практика.pdf" target="_blank" rel="noreferrer">Открыть письмо <span>↗</span></a></div></article>
+      </div>
+      <div class="course-row"><span>ДОПОЛНИТЕЛЬНАЯ ПОДГОТОВКА</span><p>PLC &amp; Automation Basics · Siemens TIA Portal и S7-1200/1500 · Technical English · Intro to Oil &amp; Gas Industry · Drilling &amp; Production</p><small>Перечень курсов указан в резюме.</small></div>
+    </section>
+
+    <section class="education-band"><div class="container education-inner"><div><span class="education-label">07 / ОБРАЗОВАНИЕ</span><h2>Автоматизация<br>и управление.</h2></div><div class="education-detail"><span>2021—2025</span><b>Kazakh-British Technical University</b><p>Бакалавриат · Automation and Control<br>Технический английский: B2 · Казахский: родной · Русский: свободно</p></div><a class="education-link" href="https://kz.linkedin.com/in/gabidolla" target="_blank" rel="noreferrer">Профиль LinkedIn <span>↗</span></a></div></section>
+
+    <section class="contact-section container" id="contact">
+      <div class="section-label"><span>08 / СВЯЗАТЬСЯ</span><i></i><span>ОТКРЫТ К ПРОФЕССИОНАЛЬНОМУ ДИАЛОГУ</span></div>
+      <div class="contact-layout"><div class="contact-copy"><h2>Давайте обсудим<br><em>инженерную задачу.</em></h2><p>КИПиА · АТХ · проектирование · АСУ ТП · нефтегазовые проекты</p><div class="contact-rows"><a href="tel:+77753456807"><span>ТЕЛЕФОН</span><b>+7 775 345 68 07</b><i>↗</i></a><a href="https://t.me/itsqrmngzy" target="_blank" rel="noreferrer"><span>TELEGRAM</span><b>@itsqrmngzy</b><i>↗</i></a><a href="mailto:kurmangazygabi@gmail.com"><span>EMAIL</span><b>kurmangazygabi@gmail.com</b><i>↗</i></a><a href="https://kz.linkedin.com/in/gabidolla" target="_blank" rel="noreferrer"><span>LINKEDIN</span><b>linkedin.com/in/gabidolla</b><i>↗</i></a></div></div>
+        <aside class="qr-card"><div class="qr-frame"><img src="assets/linkedin-qr.svg" alt="QR-код для перехода в LinkedIn Габидоллы Курмангазы" width="320" height="320" loading="lazy"></div><span class="qr-label">SCAN TO CONNECT</span><h3>Профиль и медиа<br>в LinkedIn</h3><p>QR-код ведёт в LinkedIn. Когда сайт будет опубликован, его можно заменить на постоянную ссылку портфолио.</p><a href="https://kz.linkedin.com/in/gabidolla" target="_blank" rel="noreferrer">Открыть LinkedIn <span>↗</span></a></aside>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="identity" href="#top"><span class="identity-mark">GK</span><span class="identity-label">Габидолла Курмангазы<br>ИНЖЕНЕР КИПиА / АТХ</span></a><span class="footer-center">PROJECTS · INSTRUMENTATION · CONTROL</span><a class="footer-top" href="#top">НАВЕРХ ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
